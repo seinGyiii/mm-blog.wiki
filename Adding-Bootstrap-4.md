@@ -1,3 +1,4 @@
 * Adding bootstrap
 ```
-yarn 
+yarn add bootstrap proper jquery
+```
