@@ -30,5 +30,10 @@ your-project/> express --view=ejs
 your-project/> npm i # or yarn
 ```
 
-run Atom & add project folder
+* run Atom & add project folder
+* run project
 ```
+mm-blog/>npm start
+```
+
+*open web browser and visit http://localhost:3000
