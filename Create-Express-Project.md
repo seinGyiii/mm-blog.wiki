@@ -36,4 +36,5 @@ your-project/> npm i # or yarn
 mm-blog/>npm start
 ```
 
-*open web browser and visit http://localhost:3000
+* open web browser and visit http://localhost:3000
+* add dev
