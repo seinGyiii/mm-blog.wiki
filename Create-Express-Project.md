@@ -21,9 +21,9 @@ workspace/> cd your-project
 * generate express project
 ```
 your-project/> express --view=ejs
-```
 
   destination is not empty, continue? [y/N] --> Y
+```
 
 * install modules
 ```
